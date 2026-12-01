@@ -1,0 +1,9 @@
+&a       // Where is a stored?
+*a       // What is stored where a points?
+a        // Where does a point? (if a is a pointer)
+
+a++      // Move the pointer
+(*a)++   // Increase the pointed-to value
+
+a = b;   // Copy the address
+*a = *b; // Copy the value
